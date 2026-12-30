@@ -1,0 +1,9 @@
+{
+  "model": "Random Forest",
+  "explained_output": "uncalibrated class-1 probability",
+  "sample_size": 500,
+  "example_id": 490,
+  "base_value": 0.22118912713402225,
+  "sum_contributions_plus_base": 0.06388177620004623,
+  "calibrated_probability": 0.08632480396144623
+}

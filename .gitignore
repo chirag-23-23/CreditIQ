@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+train.log
+data/raw/*.zip
+models/*.joblib
+.venv312/
+.venv*/
+.env
+.streamlit/secrets.toml

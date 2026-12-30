@@ -1,0 +1,4 @@
+risk_band,customers,avg_predicted_pct,actual_default_pct
+Low (<10%),1520,8.43,6.58
+Medium (10–30%),3217,15.28,16.07
+High (≥30%),1261,55.84,56.23

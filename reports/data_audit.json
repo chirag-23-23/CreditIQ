@@ -1,0 +1,53 @@
+{
+  "rows": 30000,
+  "columns": 25,
+  "missing_cells": 0,
+  "duplicate_ids": 0,
+  "duplicate_records_excluding_id": 35,
+  "defaults": 6636,
+  "non_defaults": 23364,
+  "default_rate": 0.2212,
+  "sha256": "30c6be3abd8dcfd3e6096c828bad8c2f011238620f5369220bd60cfc82700933",
+  "education_codes": {
+    "0": 14,
+    "1": 10585,
+    "2": 14030,
+    "3": 4917,
+    "4": 123,
+    "5": 280,
+    "6": 51
+  },
+  "marriage_codes": {
+    "0": 54,
+    "1": 13659,
+    "2": 15964,
+    "3": 323
+  },
+  "repayment_codes": {
+    "-2": 2759,
+    "-1": 5686,
+    "0": 14737,
+    "1": 3688,
+    "2": 2667,
+    "3": 322,
+    "4": 76,
+    "5": 26,
+    "6": 11,
+    "7": 9,
+    "8": 19
+  },
+  "split": {
+    "train": {
+      "n": 18002,
+      "defaults": 3983
+    },
+    "validation": {
+      "n": 6000,
+      "defaults": 1327
+    },
+    "test": {
+      "n": 5998,
+      "defaults": 1326
+    }
+  }
+}
