@@ -1,4 +1,5 @@
 # CreditIQ | Explainable Credit Default Risk
+[![Live Demo](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?logo=streamlit&logoColor=white)](https://creditiq-3z2scbhhg4elnn3hwtx5yf.streamlit.app/)
 
 An end-to-end educational machine learning project measuring next-month default risk
 for existing credit card customers. It combines financial feature engineering,
@@ -67,7 +68,7 @@ The environment includes the notebook kernel; install JupyterLab separately if d
 - SHAP for the selected base model's uncalibrated class-1 score and the XGBoost
   comparator's raw log-odds; separate from calibrated probabilities, not causal.
 - Demographic performance audit by dataset sex code and age band, not a fairness certification.
-- Test outputs exported for Power BI. No PBIX file or public deployment is supplied.
+- Test outputs exported for Power BI. Public deployment is supplied.
 
 ## Repository layout
 - `data/raw/`: original UCI workbook
